@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Registration</title>
+<link rel="stylesheet" href="NewCss.css">
+</head>
+<body>
+<center>
+<h1 style="color:lime";>REGISTRATION</h1>
+<fieldset>
+<legend>New User Only</legend>
+<div id="contain">
+<form action="NewRegistration" method="post">
+<lable class="new">Name  &nbsp &nbsp &nbsp &nbsp:  &nbsp</lable>
+<input name="name" required title="Enter Name ">
+<br>
+<lable class="new">Email  &nbsp &nbsp &nbsp:  &nbsp</lable>
+<input type="email" name="mail" required title="Enter Email">
+<br>
+<lable class="new">Password :  &nbsp</lable>
+<input type="password" pattern="[A-Za-z0-9]{4,}"  name="pass" required title="Enter Atleat 4 Characters">
+<br>
+<lable class="new" >Mobile &nbsp &nbsp :  &nbsp</lable>
+<input type="text" pattern="[0-9]{10}" title="Must Contain 10 Digits" name="mobile" required>
+<br>
+<input id="button" type="submit" value="Register"> &nbsp &nbsp &nbsp &nbsp &nbsp
+<input id="button" type="reset" value=Cancle>
+<br>
+</form>
+</div>
+</center>
+</body>
+</html>
